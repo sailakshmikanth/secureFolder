@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img_2"
+    android:gravity="center"
+    tools:context=".CreatePinActivity">
+
+    <TextView
+        android:text="Create New PIN"
+        android:textSize="24sp"
+        android:padding="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:background="@color/white"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etNewPin"
+        android:inputType="numberPassword"
+        android:maxLength="6"
+        android:background="@drawable/shape"
+        android:layout_width="match_parent"
+        android:backgroundTint="@color/white"
+        android:padding="4dp"
+        android:textColor="@color/black"
+        android:layout_height="30dp" />
+
+    <Button
+        android:id="@+id/btnCreate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/shape"
+        android:backgroundTint="@color/black"
+        android:text="Create"
+        tools:visibility="visible" />
+
+</LinearLayout>
